@@ -1,4 +1,2 @@
 # python-practice
--solving python problems daily 
-question:
-Q1: a function which takes a list and give the a new list with only the unique element from input list
+i made this repository to practice python daily which eventually helps me answer technical python questions and made me remember the basic of python
